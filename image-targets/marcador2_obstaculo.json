@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/marcador2_obstaculo_luminance.png",
+  "resources": {
+    "originalImage": "marcador2_obstaculo_original.png",
+    "croppedImage": "marcador2_obstaculo_cropped.png",
+    "thumbnailImage": "marcador2_obstaculo_thumbnail.png",
+    "luminanceImage": "marcador2_obstaculo_luminance.png"
+  },
+  "name": "marcador2_obstaculo",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 133,
+    "width": 797,
+    "height": 1063,
+    "isRotated": false,
+    "originalWidth": 1063,
+    "originalHeight": 1063
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1796087037005,
+  "updated": 1796087037005
+}

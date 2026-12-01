@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/marcador1_portada_luminance.png",
+  "resources": {
+    "originalImage": "marcador1_portada_original.png",
+    "croppedImage": "marcador1_portada_cropped.png",
+    "thumbnailImage": "marcador1_portada_thumbnail.png",
+    "luminanceImage": "marcador1_portada_luminance.png"
+  },
+  "name": "marcador1_portada",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 133,
+    "width": 797,
+    "height": 1063,
+    "isRotated": false,
+    "originalWidth": 1063,
+    "originalHeight": 1063
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1796086609702,
+  "updated": 1796086609702
+}

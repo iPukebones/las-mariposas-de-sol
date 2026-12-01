@@ -1,0 +1,27 @@
+{
+  "imagePath": "image-targets/marcador3_transformacion_luminance.png",
+  "resources": {
+    "originalImage": "marcador3_transformacion_original.png",
+    "croppedImage": "marcador3_transformacion_cropped.png",
+    "thumbnailImage": "marcador3_transformacion_thumbnail.png",
+    "luminanceImage": "marcador3_transformacion_luminance.png"
+  },
+  "name": "marcador3_transformacion",
+  "type": "PLANAR",
+  "metadata": null,
+  "moveable": false,
+  "physicalWidthInMeters": null,
+  "properties": {
+    "top": 0,
+    "left": 133,
+    "width": 797,
+    "height": 1063,
+    "isRotated": false,
+    "originalWidth": 1063,
+    "originalHeight": 1063
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1796087118575,
+  "updated": 1796087118575
+}
