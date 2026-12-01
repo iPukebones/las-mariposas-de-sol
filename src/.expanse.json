@@ -307,32 +307,6 @@
         "paused": false
       }
     },
-    "c88b1b98-4b16-4cb6-87d0-6162526a9c98": {
-      "components": {},
-      "geometry": null,
-      "id": "c88b1b98-4b16-4cb6-87d0-6162526a9c98",
-      "imageTarget": null,
-      "material": null,
-      "name": "Marcador · marcador2_obstaculo_2",
-      "order": 5.5,
-      "parentId": "9847a705-9ecc-4d4a-86ad-d6f42d057117",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ]
-    },
     "f1f677bd-9a78-491c-a23c-a6b56300993a": {
       "components": {},
       "geometry": null,
