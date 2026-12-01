@@ -30,18 +30,18 @@
         }
       },
       "name": "video2_obstaculo",
-      "order": 0.40606731318267053,
-      "parentId": "c88b1b98-4b16-4cb6-87d0-6162526a9c98",
+      "order": 0.9134833637886551,
+      "parentId": "7176cb63-340f-4e23-92f7-e26c7bcb247c",
       "position": [
         0,
-        -1.1102230246251565e-16,
-        0.5000000000000001
+        -0.5000000000000001,
+        -1.1102230246251565e-16
       ],
       "rotation": [
+        0.7071067811865476,
         0,
         0,
-        0,
-        1
+        0.7071067811865476
       ],
       "scale": [
         1,
@@ -91,6 +91,34 @@
       "material": null,
       "name": "Marcador · marcador1_portada",
       "order": 4.5,
+      "parentId": "9847a705-9ecc-4d4a-86ad-d6f42d057117",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "7176cb63-340f-4e23-92f7-e26c7bcb247c": {
+      "components": {},
+      "geometry": null,
+      "id": "7176cb63-340f-4e23-92f7-e26c7bcb247c",
+      "imageTarget": {
+        "name": "marcador2_obstaculo"
+      },
+      "material": null,
+      "name": "Marcador · marcador2_obstaculo",
+      "order": 7.5,
       "parentId": "9847a705-9ecc-4d4a-86ad-d6f42d057117",
       "position": [
         0,
